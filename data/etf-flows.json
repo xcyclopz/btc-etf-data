@@ -1,16 +1,12 @@
 {
   "source": "farside.co.uk/btc/",
   "unit": "USD millions",
-  "updatedAt": "2026-12-29T18:58:28.752Z",
+  "updatedAt": "2026-12-30T03:35:59.539Z",
   "latest": {
     "date": "2026-12-29",
-    "totalUsdM": 0
+    "totalUsdM": 1.4
   },
   "recent": [
-    {
-      "date": "2026-12-10",
-      "totalUsdM": -40.8
-    },
     {
       "date": "2026-12-11",
       "totalUsdM": -197.2
@@ -57,7 +53,7 @@
     },
     {
       "date": "2026-12-29",
-      "totalUsdM": 0
+      "totalUsdM": 1.4
     }
   ]
 }
